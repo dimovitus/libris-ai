@@ -1,0 +1,182 @@
+/* Libris design tokens — DESIGN_SYSTEM.md §4 / §20
+ *
+ * Stage 1 contract for Stages 2–8:
+ * - Do not invent new accent colors. Teal (--color-accent / --color-ai) is the only brand accent.
+ * - Prefer these tokens over hardcoded hex in app CSS.
+ * - Reader paper (--reader-bg / --reader-fg) stays independent of app theme.
+ */
+
+:root,
+[data-theme="light"] {
+  /* App surfaces */
+  --color-bg: #f2efe8;
+  --color-surface: #faf8f4;
+  --color-surface-elevated: #ffffff;
+  --color-surface-hover: #ebe6dc;
+  --color-surface-active: #e0d9cc;
+  --color-border: rgba(28, 25, 20, 0.1);
+  --color-border-strong: rgba(28, 25, 20, 0.18);
+
+  /* Text */
+  --color-text-primary: #1a1814;
+  --color-text-secondary: #5a554c;
+  --color-text-muted: #8a8478;
+  /* Alias used by overlays / legacy selectors — maps to primary */
+  --color-text: var(--color-text-primary);
+
+  /* Accent (teal only — do not add competing brand hues) */
+  --color-accent: #1a6b5c;
+  --color-accent-hover: #145a4d;
+  --color-accent-soft: rgba(26, 107, 92, 0.1);
+  --color-accent-fg: #f7f4ee;
+
+  /* Status */
+  --color-danger: #9b2c2c;
+  --color-warning: #9a6b16;
+  --color-success: #2f6b45;
+  --color-highlight: rgba(212, 175, 85, 0.45);
+
+  /* AI layer = same teal family (intelligent layer, not a second brand) */
+  --color-ai: #1a6b5c;
+  --color-ai-soft: rgba(26, 107, 92, 0.08);
+
+  /* Subtle elevation */
+  --shadow-sm: 0 1px 2px rgba(26, 24, 20, 0.05);
+  --shadow-md: 0 8px 24px rgba(26, 24, 20, 0.08);
+  --shadow-lg: 0 18px 48px rgba(26, 24, 20, 0.1);
+  --elevation-sm: var(--shadow-sm);
+  --elevation-md: var(--shadow-md);
+  --elevation-lg: var(--shadow-lg);
+
+  /* Raised surface alias (command palette / sheets) */
+  --color-surface-raised: var(--color-surface-elevated);
+
+  /* Default reader paper (overridden by data-reader-paper) — soft ink, not pure #000 */
+  --reader-bg: #f4efe6;
+  --reader-fg: #2b2721;
+}
+
+[data-theme="dark"] {
+  --color-bg: #161512;
+  --color-surface: #1e1c18;
+  --color-surface-elevated: #28251f;
+  --color-surface-hover: #2f2b24;
+  --color-surface-active: #38332b;
+  --color-border: rgba(245, 240, 230, 0.08);
+  --color-border-strong: rgba(245, 240, 230, 0.14);
+
+  --color-text-primary: #f0ebe2;
+  --color-text-secondary: #b0a99c;
+  --color-text-muted: #7a7468;
+  --color-text: var(--color-text-primary);
+
+  --color-accent: #3d9a88;
+  --color-accent-hover: #4aaf9b;
+  --color-accent-soft: rgba(61, 154, 136, 0.15);
+  --color-accent-fg: #0f1412;
+
+  --color-danger: #e07070;
+  --color-warning: #d4a84b;
+  --color-success: #6cbc86;
+  --color-highlight: rgba(212, 175, 85, 0.28);
+
+  --color-ai: #3d9a88;
+  --color-ai-soft: rgba(61, 154, 136, 0.12);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 22px 50px rgba(0, 0, 0, 0.4);
+  --elevation-sm: var(--shadow-sm);
+  --elevation-md: var(--shadow-md);
+  --elevation-lg: var(--shadow-lg);
+
+  --color-surface-raised: var(--color-surface-elevated);
+
+  --reader-bg: #1c1a16;
+  --reader-fg: #d8d0c4;
+}
+
+/* Reader paper modes (independent of app theme).
+ * Softened ink/paper — avoid pure #000 / #FFF by default.
+ * Dual-layer fiber + luminance live in app.css (.reader), not here.
+ * P2 contrast QA: cream/sepia slightly clearer ink; dark/OLED keep soft lift. */
+[data-reader-paper="white"] {
+  --reader-bg: #f7f6f3;
+  --reader-fg: #292622;
+  --reader-paper-tone: light;
+}
+[data-reader-paper="paper"] {
+  --reader-bg: #f4efe6;
+  --reader-fg: #2b2721;
+  --reader-paper-tone: light;
+}
+[data-reader-paper="cream"] {
+  --reader-bg: #f0e6d4;
+  --reader-fg: #2e2820;
+  --reader-paper-tone: light;
+}
+[data-reader-paper="gray"] {
+  --reader-bg: #e6e4df;
+  --reader-fg: #282622;
+  --reader-paper-tone: light;
+}
+[data-reader-paper="sepia"] {
+  --reader-bg: #ebe0cc;
+  --reader-fg: #3a2e20;
+  --reader-paper-tone: light;
+}
+[data-reader-paper="dark"] {
+  --reader-bg: #24211c;
+  --reader-fg: #d8d0c4;
+  --reader-paper-tone: dark;
+}
+[data-reader-paper="oled"] {
+  --reader-bg: #0a0a0a;
+  --reader-fg: #d4cdc2;
+  --reader-paper-tone: dark;
+}
+
+:root {
+  /* Typography roles */
+  --font-ui: "DM Sans", "Segoe UI", system-ui, sans-serif;
+  --font-reading: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-mono: "IBM Plex Mono", "Cascadia Code", ui-monospace, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Layout chrome */
+  --reader-max: 38rem;
+  --header-h: 3.25rem;
+  --chrome-h: 3.5rem;
+  --nav-w: 13.5rem;
+  --context-w: 22rem;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 120ms;
+  --duration: 200ms;
+  --duration-slow: 320ms;
+
+  --focus-ring: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-accent);
+}

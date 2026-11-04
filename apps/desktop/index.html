@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/brand/web/icons/maskable/maskable-48.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Libris AI</title>
+    <!-- Reading + UI faces: self-hosted via src/fonts.css (no Google display=swap FOUT). -->
+    <style>
+      html,
+      body,
+      #root {
+        margin: 0;
+        height: 100%;
+        background: #14241f;
+        color: #f0ead8;
+      }
+      @media (prefers-color-scheme: light) {
+        html,
+        body,
+        #root {
+          background: #f3efe6;
+          color: #1c1914;
+        }
+      }
+      .boot-fallback {
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        height: 100%;
+        font-family: "Segoe UI", sans-serif;
+        text-align: center;
+        gap: 0.5rem;
+        background: inherit;
+        color: inherit;
+      }
+      .boot-fallback h1 {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 2rem;
+        margin: 0;
+        letter-spacing: -0.03em;
+      }
+      .boot-fallback p {
+        margin: 0;
+        opacity: 0.72;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot-fallback">
+        <img src="/brand/web/icons/maskable/maskable-192.png" width="96" height="96" alt="" />
+        <h1>Libris AI</h1>
+        <p>Starting…</p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

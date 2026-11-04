@@ -1,0 +1,22 @@
+{
+  "engineId": "libris-classic-vector-v1",
+  "exportedAt": "2026-09-21T13:50:10.691Z",
+  "presetId": "store",
+  "files": [
+    {
+      "relativePath": "store/banners/banner-hero-wide-1920x1080.png",
+      "sha256": "8f8fd1d3e2d9a60de60a77383807e2836bd0be20b0591eaef79be7d4f61e83e4",
+      "bytes": 181309
+    },
+    {
+      "relativePath": "store/banners/banner-promo-square-1080x1080.png",
+      "sha256": "aa677e3ea14d7ea99111f0359f2fe33101cd05dc8bbab55bc36155bc147c4e35",
+      "bytes": 86555
+    },
+    {
+      "relativePath": "store/banners/banner-store-feature-1024x500.png",
+      "sha256": "b3e33de860265562b1be640b2050f55128024cd7c537b7e6f3fbc6c8984429ad",
+      "bytes": 76518
+    }
+  ]
+}

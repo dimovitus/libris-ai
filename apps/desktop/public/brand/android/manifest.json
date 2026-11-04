@@ -1,0 +1,156 @@
+{
+  "engineId": "local-export-packer-v1",
+  "pipelineVersion": 1,
+  "presetId": "android",
+  "exportedAt": "2026-09-19T13:06:00.831779800+00:00",
+  "files": [
+    {
+      "relativePath": "export/android/icons/background/background-48.png",
+      "sourcePath": "compiled/adaptive-icons/background-48.png",
+      "sha256": "9c5f7bbdd08c16ef3e4207f56aca933b39beb19184360c8690e9c8bfe5a8d5e0",
+      "bytes": 278
+    },
+    {
+      "relativePath": "export/android/icons/background/background-72.png",
+      "sourcePath": "compiled/adaptive-icons/background-72.png",
+      "sha256": "5bb4b1027cf9326b90323a6d338d6d75874e852bf81aece3d099176aedc85ffd",
+      "bytes": 410
+    },
+    {
+      "relativePath": "export/android/icons/background/background-96.png",
+      "sourcePath": "compiled/adaptive-icons/background-96.png",
+      "sha256": "6550d8e7f8aafb3399959a85e483df8dd00f4c81e6b886d90f34704e746324e4",
+      "bytes": 542
+    },
+    {
+      "relativePath": "export/android/icons/background/background-128.png",
+      "sourcePath": "compiled/adaptive-icons/background-128.png",
+      "sha256": "5ca840ceafcc6768c67c248aecb0b8c18dd4117a1110efe7d61854c966d2be74",
+      "bytes": 698
+    },
+    {
+      "relativePath": "export/android/icons/background/background-192.png",
+      "sourcePath": "compiled/adaptive-icons/background-192.png",
+      "sha256": "21c1d896ac3cc71872841afd71f9dd9a5f347bda13ce4916e0bdcb15e1c2f0b5",
+      "bytes": 1226
+    },
+    {
+      "relativePath": "export/android/icons/background/background-512.png",
+      "sourcePath": "compiled/adaptive-icons/background-512.png",
+      "sha256": "c0300530c4bdfcce528469093441ca2ca67d393d1e313ccd2851d06787332d40",
+      "bytes": 6266
+    },
+    {
+      "relativePath": "export/android/icons/foreground/foreground-48.png",
+      "sourcePath": "compiled/adaptive-icons/foreground-48.png",
+      "sha256": "fa595088b72e970392178947baaae2ecd5a463dfe8a90f831eb5b87958f1dfb8",
+      "bytes": 1724
+    },
+    {
+      "relativePath": "export/android/icons/foreground/foreground-72.png",
+      "sourcePath": "compiled/adaptive-icons/foreground-72.png",
+      "sha256": "51d15ffccc58222cd96708be211bb4f115d3afe9f63c9e31decdf0edbb5c8ad3",
+      "bytes": 3303
+    },
+    {
+      "relativePath": "export/android/icons/foreground/foreground-96.png",
+      "sourcePath": "compiled/adaptive-icons/foreground-96.png",
+      "sha256": "131e3850f066ce11c9513057f50fd91b03700e089c55675ed4a0cb29b2f753b8",
+      "bytes": 5253
+    },
+    {
+      "relativePath": "export/android/icons/foreground/foreground-128.png",
+      "sourcePath": "compiled/adaptive-icons/foreground-128.png",
+      "sha256": "e871f2dae1205d9af1f866ef662f7dc4a3cb6104a2c4bb17a28c1efb781a7de9",
+      "bytes": 8570
+    },
+    {
+      "relativePath": "export/android/icons/foreground/foreground-192.png",
+      "sourcePath": "compiled/adaptive-icons/foreground-192.png",
+      "sha256": "a9254af94d48c5f72848d65a9bea9fa0225e809add96184977d4b2aaabcf7640",
+      "bytes": 18370
+    },
+    {
+      "relativePath": "export/android/icons/foreground/foreground-512.png",
+      "sourcePath": "compiled/adaptive-icons/foreground-512.png",
+      "sha256": "e4f709976af3a3c22e9a687c282ee762f746077eee2ac5ff95dc97d13b8e47bd",
+      "bytes": 145111
+    },
+    {
+      "relativePath": "export/android/icons/maskable/maskable-48.png",
+      "sourcePath": "compiled/adaptive-icons/maskable-48.png",
+      "sha256": "c244c377a954266c78430cce7affff6c11ad2db584acc9ad203dfe89ae324e20",
+      "bytes": 2498
+    },
+    {
+      "relativePath": "export/android/icons/maskable/maskable-72.png",
+      "sourcePath": "compiled/adaptive-icons/maskable-72.png",
+      "sha256": "840de42766ed7d789606dd806f7cb2a46c0a5d86ed4258daccf5a4b9413d105e",
+      "bytes": 4931
+    },
+    {
+      "relativePath": "export/android/icons/maskable/maskable-96.png",
+      "sourcePath": "compiled/adaptive-icons/maskable-96.png",
+      "sha256": "4f76c856a2787064b93a68ed615bc3bb7d358e0eaa7f12d47d0fe5b39f77be63",
+      "bytes": 8251
+    },
+    {
+      "relativePath": "export/android/icons/maskable/maskable-128.png",
+      "sourcePath": "compiled/adaptive-icons/maskable-128.png",
+      "sha256": "2e684819aa5176ac9ca035d8c317e6cd388f18f0e1dc48bd992cc88a168375fb",
+      "bytes": 14156
+    },
+    {
+      "relativePath": "export/android/icons/maskable/maskable-192.png",
+      "sourcePath": "compiled/adaptive-icons/maskable-192.png",
+      "sha256": "f37da3778e962a04e0a20d2a986a4c2e3208424075a807c6e269122cf3fff089",
+      "bytes": 31659
+    },
+    {
+      "relativePath": "export/android/icons/maskable/maskable-512.png",
+      "sourcePath": "compiled/adaptive-icons/maskable-512.png",
+      "sha256": "30ec78ea60056d49c59a0c993dd1b96b7e487cfa711d66453bdb2e2574c4016a",
+      "bytes": 260776
+    },
+    {
+      "relativePath": "export/android/icons/legacy/legacy-48.png",
+      "sourcePath": "compiled/adaptive-icons/legacy-48.png",
+      "sha256": "c244c377a954266c78430cce7affff6c11ad2db584acc9ad203dfe89ae324e20",
+      "bytes": 2498
+    },
+    {
+      "relativePath": "export/android/icons/legacy/legacy-72.png",
+      "sourcePath": "compiled/adaptive-icons/legacy-72.png",
+      "sha256": "840de42766ed7d789606dd806f7cb2a46c0a5d86ed4258daccf5a4b9413d105e",
+      "bytes": 4931
+    },
+    {
+      "relativePath": "export/android/icons/legacy/legacy-96.png",
+      "sourcePath": "compiled/adaptive-icons/legacy-96.png",
+      "sha256": "4f76c856a2787064b93a68ed615bc3bb7d358e0eaa7f12d47d0fe5b39f77be63",
+      "bytes": 8251
+    },
+    {
+      "relativePath": "export/android/icons/legacy/legacy-128.png",
+      "sourcePath": "compiled/adaptive-icons/legacy-128.png",
+      "sha256": "2e684819aa5176ac9ca035d8c317e6cd388f18f0e1dc48bd992cc88a168375fb",
+      "bytes": 14156
+    },
+    {
+      "relativePath": "export/android/icons/legacy/legacy-192.png",
+      "sourcePath": "compiled/adaptive-icons/legacy-192.png",
+      "sha256": "f37da3778e962a04e0a20d2a986a4c2e3208424075a807c6e269122cf3fff089",
+      "bytes": 31659
+    },
+    {
+      "relativePath": "export/android/icons/legacy/legacy-512.png",
+      "sourcePath": "compiled/adaptive-icons/legacy-512.png",
+      "sha256": "30ec78ea60056d49c59a0c993dd1b96b7e487cfa711d66453bdb2e2574c4016a",
+      "bytes": 260776
+    }
+  ],
+  "missing": [
+    "identity-master"
+  ],
+  "notes": "Adaptive icon layers (background / foreground / maskable / legacy) + identity mark."
+}

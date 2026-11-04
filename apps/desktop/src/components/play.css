@@ -1,0 +1,67 @@
+.play-view { height: 100%; overflow-y: auto; padding: clamp(24px, 4vw, 64px); color: var(--color-text-primary); }
+.play-view > * { max-width: 1080px; margin-inline: auto; }
+.play-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 36px; }
+.play-header h1 { font-family: var(--font-reading); font-size: clamp(28px, 3vw, 42px); font-weight: 500; margin: 8px 0; letter-spacing: -.03em; }
+.play-header h1:focus { outline: none; }
+.play-header p { color: var(--color-text-secondary); }
+.play-cover { width: 64px; height: 92px; flex-shrink: 0; }
+.play-cover .fallback-title { color: #fff; font-size: 11px; line-height: 1.3; padding: 8px; margin: 0; }
+.play-eyebrow { font-size: 11px; letter-spacing: .15em; text-transform: uppercase; }
+.play-setup, .play-draft { max-width: 720px; display: grid; gap: 18px; }
+.play-view h2 { font-size: 19px; font-weight: 500; margin: 16px 0 4px; }
+.play-view h3 { font-size: 14px; margin: 26px 0 10px; }
+.play-view p { line-height: 1.65; }
+.play-view input:not([type=checkbox]), .play-view select, .play-view textarea { width: 100%; background: var(--color-surface); color: var(--color-text-primary); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 12px 14px; font: inherit; }
+.play-view textarea { min-height: 100px; resize: vertical; }
+.play-view :is(input, select, textarea, button, summary):focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+.play-view button:disabled { opacity: .5; cursor: wait; }
+.play-view label { font-size: 14px; }
+.play-check { display: flex; align-items: start; gap: 10px; line-height: 1.6; }
+.play-check input { margin-top: 5px; accent-color: var(--color-accent); }
+.play-muted, .play-view small { color: var(--color-text-secondary); font-size: 13px; }
+.play-view small { display: block; }
+.play-view details { padding: 18px 0; border-block: 1px solid var(--color-border); }
+.play-view summary { cursor: pointer; font-size: 14px; }
+.play-fact { padding: 16px 0; border-bottom: 1px solid var(--color-border); }
+.play-fact > label:last-child { margin-top: 8px; margin-left: 24px; }
+.play-message { padding: 16px 20px; border: 1px solid var(--color-border); border-radius: var(--radius-md); margin-bottom: 18px; }
+.play-error { color: var(--color-danger); }
+.play-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-block: 16px; border-bottom: 1px solid var(--color-border); font-size: 13px; }
+.play-layout { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: clamp(28px, 5vw, 72px); margin-top: 32px; }
+.play-narrative { max-width: 680px; }
+.play-scene { white-space: pre-wrap; font-family: var(--font-reading); font-size: 21px; line-height: 1.85 !important; }
+.play-choices { display: grid; margin-top: 32px; }
+.play-choice { border-bottom: 1px solid var(--color-border); padding-bottom: 12px; min-width: 0; }
+.play-choice > button { border-bottom: 0; }
+.play-check-preview { display: grid; gap: 5px; padding: 8px; font-size: 12px; line-height: 1.6; color: var(--color-text-primary); overflow-wrap: anywhere; }
+.play-check-preview strong { font-weight: 500; }
+.play-choices button, .play-sessions button { display: flex; align-items: center; gap: 18px; width: 100%; padding: 18px 8px; background: transparent; border: 0; border-bottom: 1px solid var(--color-border); color: var(--color-text-primary); font: inherit; text-align: start; cursor: pointer; }
+.play-choices button:not(:disabled):hover, .play-sessions button:not(:disabled):hover { background: var(--color-surface-hover); }
+.play-choices button > span { font-size: 11px; color: var(--color-text-secondary); }
+.play-sessions button { justify-content: space-between; }
+.play-freeform { display: grid; gap: 12px; margin-top: 36px; }
+.play-freeform button { justify-self: end; }
+.play-journal { border-left: 1px solid var(--color-border); padding-left: 24px; font-size: 14px; }
+.play-roll, .play-ending { font-size: 14px; color: var(--color-text-secondary); }
+.play-ending { padding: 24px 0; font-style: italic; }
+.play-narration { border-left: 2px solid var(--color-border); padding-left: 20px; margin: 24px 0; }
+.play-narration .play-scene { font-size: 19px; }
+.play-outcome { border: 1px solid var(--color-border); border-left: 3px solid var(--color-accent); border-radius: var(--radius-md); background: var(--color-surface); padding: 18px 22px; margin-bottom: 24px; }
+.play-outcome h2 { margin: 0 0 10px; font-size: 16px; }
+.play-outcome ul:empty { display: none; }
+.play-outcome ul { padding-left: 20px; line-height: 1.65; }
+.play-outcome p:last-child { margin-bottom: 0; }
+.play-history ol { max-height: 24rem; overflow-y: auto; padding-left: 30px; }
+.play-history li { padding: 8px 4px; line-height: 1.5; overflow-wrap: anywhere; }
+.play-draft li { margin-bottom: 18px; line-height: 1.7; }
+.play-rpg { min-width: 0; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 18px; margin: 18px 0; }
+.play-stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 12px; margin: 16px 0; }
+.play-stat-grid label { display: grid; gap: 6px; }
+.play-item-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+.play-item-row input, .play-item-row select { min-width: 60px; flex: 1; width: 100px; }
+.play-creation-progress { display: flex; align-items: flex-start; gap: 16px; padding: 20px; border: 1px solid var(--color-border); border-radius: var(--radius-md); color: var(--color-text-primary); }
+.play-creation-progress p { margin: 8px 0; }
+.play-spinner { flex: 0 0 24px; width: 24px; height: 24px; border: 3px solid var(--color-border); border-top-color: var(--color-text-primary); border-radius: 50%; animation: play-spin 1s linear infinite; }
+@keyframes play-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .play-spinner { animation: none; } }
+@media (max-width: 850px) { .play-layout { grid-template-columns: 1fr; } .play-journal { border-left: 0; border-top: 1px solid var(--color-border); padding: 12px 0; } .play-view { padding: 24px; } }

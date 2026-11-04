@@ -1,0 +1,14 @@
+node_modules
+dist
+.turbo
+*.local
+.DS_Store
+src-tauri/target
+apps/*/src-tauri/target
+*.db
+.env
+.env.*
+!.env.example
+
+tmp/
+fatal.pdf

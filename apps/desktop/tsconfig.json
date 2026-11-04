@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "baseUrl": ".",
+    "paths": {
+      "@libris/core": ["../../packages/core/src"],
+      "@libris/epub": ["../../packages/epub/src"],
+      "@libris/pdf": ["../../packages/pdf/src"],
+      "@libris/book-parser": ["../../packages/book-parser/src"],
+      "@libris/db": ["../../packages/db/src"],
+      "@libris/ai": ["../../packages/ai/src"],
+      "@libris/ui": ["../../packages/ui/src"],
+      "@libris/reader": ["../../packages/reader/src"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["src/cover-qa.tsx"]
+}

@@ -1,0 +1,26 @@
+{
+  "engineId": "local-export-packer-v1",
+  "exportedAt": "2026-09-19T13:06:00.831779800+00:00",
+  "notes": "Local folder packaging only — not App Store / Play Console submission.",
+  "pipelineVersion": 1,
+  "presets": [
+    {
+      "fileCount": 24,
+      "folderRelative": "export/android",
+      "manifestRelative": "export/android/manifest.json",
+      "presetId": "android"
+    },
+    {
+      "fileCount": 8,
+      "folderRelative": "export/web",
+      "manifestRelative": "export/web/manifest.json",
+      "presetId": "web"
+    },
+    {
+      "fileCount": 3,
+      "folderRelative": "export/store",
+      "manifestRelative": "export/store/manifest.json",
+      "presetId": "store"
+    }
+  ]
+}

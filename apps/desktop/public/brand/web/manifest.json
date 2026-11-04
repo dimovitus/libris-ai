@@ -1,0 +1,47 @@
+{
+  "engineId": "libris-classic-vector-v1",
+  "exportedAt": "2026-09-21T13:50:10.548Z",
+  "presetId": "web",
+  "files": [
+    {
+      "relativePath": "web/banners/banner-open-graph-1200x630.png",
+      "sha256": "a9143442a682e6772a929d679bb1f16d1ea618e194a083f1ff4d373f825fd50c",
+      "bytes": 78755
+    },
+    {
+      "relativePath": "web/banners/banner-twitter-wide-1500x500.png",
+      "sha256": "67a3cce0200d9604b358cc8f1585a6a201282b19752b82cb454aea6974db8e9b",
+      "bytes": 99919
+    },
+    {
+      "relativePath": "web/icons/maskable/maskable-128.png",
+      "sha256": "26fcaa325eeae767ad71fe2db529ac7b74be94e2f7e7f47a6b507a1ffcc777ec",
+      "bytes": 7769
+    },
+    {
+      "relativePath": "web/icons/maskable/maskable-192.png",
+      "sha256": "74a0b6d16a469974d246ae6c6ecb62a4fd6225f308c74a0ed1916ea69958cc21",
+      "bytes": 14583
+    },
+    {
+      "relativePath": "web/icons/maskable/maskable-48.png",
+      "sha256": "f92ba50ce58c2db742331c8f4df22d445c48e9d7e238b0625bc25658b70db369",
+      "bytes": 1903
+    },
+    {
+      "relativePath": "web/icons/maskable/maskable-512.png",
+      "sha256": "3ff39175a748dc1233cdf480c5fb83cfb64843a4a8632de6695caf1b0b2f1a53",
+      "bytes": 57526
+    },
+    {
+      "relativePath": "web/icons/maskable/maskable-72.png",
+      "sha256": "d33cf2c36cba4af630c20ada98b23ac49feb5997cef21df1b1d62fa624b06573",
+      "bytes": 3343
+    },
+    {
+      "relativePath": "web/icons/maskable/maskable-96.png",
+      "sha256": "1110590a904da3531209ea137b23da39ef9d91ecf4492247e7ac5eeacc40f309",
+      "bytes": 5422
+    }
+  ]
+}

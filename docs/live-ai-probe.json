@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-10-05T14:30:47.794Z",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "endpoint": "https://generativelanguage.googleapis.com",
+  "credentialPresent": true,
+  "tests": [
+    {
+      "name": "gurps4-basic",
+      "ok": true,
+      "seconds": 1,
+      "result": {
+        "stats": [
+          {
+            "id": "ST",
+            "value": 10
+          },
+          {
+            "id": "DX",
+            "value": 10
+          },
+          {
+            "id": "IQ",
+            "value": 12
+          },
+          {
+            "id": "HT",
+            "value": 11
+          }
+        ],
+        "points": 50,
+        "repaired": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#264f3d"/><stop offset="1" stop-color="#102a21"/></linearGradient><radialGradient id="glow"><stop stop-color="#a6914e" stop-opacity=".15"/><stop offset="1" stop-color="#a6914e" stop-opacity="0"/></radialGradient><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff1cb"/><stop offset="1" stop-color="#d2b67a"/></linearGradient></defs>
+<rect width="1200" height="480" rx="12" fill="url(#bg)"/>
+<rect x="14" y="14" width="1172" height="452" rx="6" fill="none" stroke="#b8995a"/>
+<rect x="21" y="21" width="1158" height="438" rx="3" fill="none" stroke="#b8995a" opacity=".24"/>
+<g transform="translate(90 102)" stroke-linejoin="round"><path d="M20 46c54-14 107-2 152 23 45-25 98-37 152-23v204c-56-13-106-5-152 21-46-26-96-34-152-21z" fill="#0d241b" stroke="#bfa268" stroke-width="5"/><path d="M36 29c48-4 94 10 136 35 42-25 88-39 136-35v207c-49-5-94 8-136 29-42-21-87-34-136-29z" fill="url(#paper)" stroke="#d8c18e" stroke-width="2"/><path d="M172 64v199" stroke="#a08550" stroke-width="3"/><g fill="none" stroke="#aa8d52" stroke-width="3"><path d="M60 72q44 0 87 26M60 99q44 0 87 26M60 126q44 0 87 26M60 153q44 0 87 26M60 180q44 0 87 26M197 98q43-26 87-26M197 125q43-26 87-26M197 152q43-26 87-26M197 179q43-26 87-26"/></g><path d="M244 31v152l17-14 17 7V27" fill="#254d37" stroke="#baa06a" stroke-width="2"/></g>
+<path d="M465 100v280" stroke="#bfa16a" opacity=".5"/>
+<g fill="#ecdbb1" font-family="Georgia, 'Times New Roman', serif"><text x="530" y="220" font-size="76" letter-spacing="2">Libris AI</text><text x="534" y="275" font-size="23" letter-spacing="5">БОЛЬШЕ, ЧЕМ ЧТЕНИЕ</text></g>
+<g fill="none" stroke="#bfa16a"><path d="M530 324h142m36 0h300M690 317l7 7-7 7-7-7zM678 324c-18-16-18 16 0 0Zm24 0c18-16 18 16 0 0Z"/></g>
+<g fill="none" stroke="#bfa16a" opacity=".22" stroke-width="1.5"><path d="M1075 398c-37-82 0-176 66-242M1101 228c-48-2-55-29-54-52 27 7 44 28 54 52Zm-23 54c45-8 65-33 65-56-30 6-52 26-65 56Zm-8 59c-41-20-59-49-50-75 26 17 42 42 50 75Zm12 46c49-6 76-34 82-61-37 4-60 27-82 61Z"/></g>
+</svg>

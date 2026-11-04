@@ -1,0 +1,173 @@
+/* Literary classic: decorative layers never intercept reading or controls. */
+.ice-control-label { display: none; }
+@media(min-width:1000px) {
+  html[data-ui-chrome="classic"] .ice-toolbar .ice-tools button { width: auto; display: inline-flex; align-items: center; gap: 8px; padding: 0 10px; font-size: 23px; }
+  html[data-ui-chrome="classic"] .ice-toolbar .ice-tools .ice-control-label { display: inline; font: 14px var(--font-classic-display); white-space: nowrap; }
+}
+.library-add-tile { display: none; }
+html[data-ui-chrome="classic"] .library-add-tile {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+  min-height: 260px; padding: 24px; color: #725c34; font: 17px/1.4 var(--font-classic-display);
+  border: 1px dashed #bda576; border-radius: 6px; background: #fff7e518;
+}
+html[data-ui-chrome="classic"] .library-add-tile > span { display: grid; place-items: center; width: 45px; height: 45px; border: 1px solid #b49a68; border-radius: 50%; font-size: 30px; }
+html[data-ui-chrome="classic"] .library-add-tile::after { content: ""; width: 100%; height: 24px; background: url('/ornaments/flourish.svg') center / contain no-repeat; }
+html[data-ui-chrome="classic"] .library-add-tile:hover { background: #fff7e568; }
+html[data-ui-chrome="classic"] .library-footer-actions { display: none; }
+html[data-ui-chrome="classic"] .libris-book-cover .fallback-title { padding: 13px; overflow-wrap: normal; hyphens: auto; font-size: 15px; }
+html[data-ui-chrome="classic"] :is(.library-sort,.settings-nav,.studio-steps) { background: #eee3c8; border: 1px solid #c0ab80; border-radius: 4px; }
+html[data-ui-chrome="classic"] {
+  --font-classic-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --ice-leather: #15362b;
+  --ice-leather-mid: #204638;
+  --ice-leather-deep: #10261f;
+  --ice-leather-ink: #e5d6af;
+  --ice-leather-muted: #c7b281;
+  --ice-paper-top: #f5ecd5;
+  --ice-paper-bottom: #e8d9b8;
+  --ice-gold: #9f8250;
+}
+html[data-ui-chrome="classic"] .shell {
+  grid-template-rows: 36px minmax(0, 1fr);
+  border: 1px solid #a78b54; border-radius: 9px; overflow: hidden;
+  box-shadow: inset 0 0 0 2px #ffffff16;
+}
+html[data-ui-chrome="classic"] .shell-header {
+  display: grid; min-height: 36px; padding: 0 15px;
+  background: url('/ornaments/paper-grain.svg'), linear-gradient(100deg, #163a2e, #10251e);
+  border-bottom: 1px solid #a58a5666; color: #e4d3a8;
+}
+html[data-ui-chrome="classic"] .shell-brand,
+html[data-ui-chrome="classic"] .shell-title,
+html[data-ui-chrome="classic"] .shell-header .libris-icon-btn { color: #e4d3a8; }
+html[data-ui-chrome="classic"] .shell-brand-text { font: 16px var(--font-classic-display); }
+html[data-ui-chrome="classic"] .shell-title { font: 12px var(--font-classic-display); letter-spacing: .12em; }
+.classic-brand-icon { display: none; }
+html[data-ui-chrome="classic"] .classic-brand-icon { display: block; width: 25px; height: 25px; }
+html[data-ui-chrome="classic"] .shell-brand .shell-mark,
+html[data-ui-chrome="classic"] .shell-nav-brand,
+html[data-ui-chrome="classic"] .shell-nav-theme { display: none; }
+html[data-ui-chrome="classic"] .shell-nav {
+  padding: 20px 9px 12px; border-right: 3px double #a38b5766;
+  background: url('/ornaments/paper-grain.svg'), radial-gradient(ellipse at top, #214639, #102b23 85%);
+  box-shadow: inset -4px 0 6px #071c2240;
+}
+html[data-ui-chrome="classic"] .shell-nav-item { font: 15px/1.35 var(--font-classic-display); border-radius: 4px; }
+html[data-ui-chrome="classic"] .shell-nav-item.active {
+  background: url('/ornaments/paper-grain.svg'), linear-gradient(#f5ebd2, #daca9e);
+  border: 1px solid #bba16c; box-shadow: inset 0 0 0 2px #f6edda88, 0 2px 4px #071b2655;
+}
+html[data-ui-chrome="classic"] .shell-nav-icon { color: #d8c28c; width: 21px; height: 21px; }
+html[data-ui-chrome="classic"] .shell-nav-item.active .shell-nav-icon { color: #204d3b; }
+.shell-literary-note { display: none; }
+html[data-ui-chrome="classic"] .shell-literary-note {
+  display: block; position: relative; padding: 18px 14px 35px; margin: auto 0 0;
+  font: italic 14px/1.55 var(--font-classic-display); color: #d0b77f;
+  background: url('/ornaments/flourish.svg') center bottom 10px / 130px 18px no-repeat;
+}
+html[data-ui-chrome="classic"] .shell-nav-secondary { margin-top: 12px; }
+html[data-ui-chrome="classic"] .shell-nav-sep { display: none; }
+html[data-ui-chrome="classic"] .shell-main {
+  background: url('/ornaments/paper-grain.svg'), radial-gradient(ellipse at 40% 20%, #fcf5e3, var(--ice-paper-bottom));
+  background-size: 180px 180px, auto;
+}
+html[data-ui-chrome="classic"] :is(.library,.studio,.settings,.play-view) { position: relative; isolation: isolate; }
+html[data-ui-chrome="classic"] :is(.library,.studio,.settings,.play-view)::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none; right: 8px; bottom: 12px;
+  width: clamp(100px, 19vw, 250px); height: 380px; opacity: .18;
+  background: url('/ornaments/books-leaves.svg') bottom right / contain no-repeat;
+}
+html[data-ui-chrome="classic"] .library-heading,
+html[data-ui-chrome="classic"] .settings-header h1,
+html[data-ui-chrome="classic"] .studio-header h1,
+html[data-ui-chrome="classic"] .play-header h1 { font-weight: 400; color: #27291f; }
+html[data-ui-chrome="classic"] :is(.library-heading,.settings-header h1,.studio-header h1,.play-header h1)::after {
+  content: ""; display: block; width: 150px; height: 20px; margin-top: 4px;
+  background: url('/ornaments/flourish.svg') center / contain no-repeat;
+}
+html[data-ui-chrome="classic"] :is(.library-header,.studio-header,.play-header,.settings-header) { border-color: #bfa87866; }
+html[data-ui-chrome="classic"] :is(.library-item-wrap,.studio-panel,.play-setup,.settings-block) {
+  background: #fff9e72b; border-color: #c7b487; box-shadow: inset 0 0 0 2px #fffbeb40, 0 3px 8px #745e2910;
+}
+html[data-ui-chrome="classic"] .libris-btn { border-radius: 4px; box-shadow: inset 0 1px #fff9d950, 0 2px 3px #69562d24; }
+html[data-ui-chrome="classic"] .libris-btn:not(.secondary):not(.ghost):not(.ai) { background: linear-gradient(#315b48, #183c2d); color: #f1dfb5; border: 1px solid #586b4c; }
+html[data-ui-chrome="classic"] .libris-btn.secondary { background: linear-gradient(#f7efd9, #e7dabc); border-color: #beac83; }
+html[data-ui-chrome="classic"] :is(.settings-block h2,.studio-panel h2,.play-view h2) { color: #68502c; letter-spacing: .06em; }
+/* Book mode and scroll mode share the same paper, ink and decorative edges. */
+html[data-ui-chrome="classic"] .ice-reader {
+  border: 1px solid #aa905d; border-radius: 9px; background: #15362b;
+  grid-template-rows: 30px 48px minmax(0, 1fr) 36px;
+}
+html[data-ui-chrome="classic"] :is(.ice-titlebar,.ice-toolbar,.ice-footer) {
+  background: url('/ornaments/paper-grain.svg'), linear-gradient(#1d4032,#112c23);
+  color: #dbc392; border-color: #a38b5766; box-shadow: none;
+}
+html[data-ui-chrome="classic"] .ice-titlebar { font: 14px var(--font-classic-display); padding-inline: 14px; }
+html[data-ui-chrome="classic"] .ice-title-emblem { width: 24px; color: transparent; background: url('/ornaments/book-mark.svg') center / contain no-repeat; }
+html[data-ui-chrome="classic"] .ice-toolbar button,
+html[data-ui-chrome="classic"] .ice-footer button { color: #dbc392; }
+html[data-ui-chrome="classic"] .ice-digits { font: 19px var(--font-classic-display); background: none; color: #dbc392; letter-spacing: .03em; }
+html[data-ui-chrome="classic"] .ice-book {
+  margin: 4px 10px 0; padding-block: 35px 28px; border: 1px solid #b39a65; border-radius: 13px;
+  background: url('/ornaments/paper-grain.svg'), linear-gradient(90deg,#c5ae7e,#f5ead1 3%,#f7efd9 46%,#d6c29c 49.5%,#8f7854 50%,#e8d8b9 51%,#f6edd7 55%,#f3e6ca 97%,#c5ae7e);
+  box-shadow: inset 5px 0 #cab78f, inset -5px 0 #cab78f, inset 8px 0 #f5ebd5, inset -8px 0 #f5ebd5;
+}
+html[data-ui-chrome="classic"] .ice-book::before {
+  content: ""; position: absolute; inset: 14px 20px; border-block: 1px solid #ad925f66; pointer-events: none;
+  background: url('/ornaments/flourish.svg') center bottom / 170px 18px no-repeat;
+}
+html[data-ui-chrome="classic"] .ice-book[data-columns="1"],
+html[data-ui-chrome="classic"] .ice-book[data-flow="scroll"] {
+  background: url('/ornaments/paper-grain.svg'), radial-gradient(ellipse at top,#faf2dd,#ecddbb);
+}
+html[data-ui-chrome="classic"] .ice-columns { font-family: var(--font-classic-display); color: #26271e; }
+html[data-ui-chrome="classic"] .ice-chapter-heading h1 { font-family: var(--font-classic-display); color: #893526; font-size: 1.3em; letter-spacing: .025em; }
+html[data-ui-chrome="classic"] .ice-chapter-heading p { font-family: var(--font-classic-display); color: #282a21; }
+html[data-ui-chrome="classic"] .ice-chapter-heading::after { content: ""; display: block; height: 24px; background: url('/ornaments/flourish.svg') center / 150px 20px no-repeat; }
+html[data-ui-chrome="classic"] .ice-columns > p::first-letter { color: #254d37; }
+html[data-ui-chrome="classic"] .ice-footer { font: 13px var(--font-classic-display); }
+html[data-ui-chrome="classic"] .ice-panel,
+html[data-ui-chrome="classic"] .ice-dialog { background: url('/ornaments/paper-grain.svg'),#efe4c9; border: 1px solid #b29b70; border-radius: 6px; }
+
+/* Night edition: preserve the binding and gold, dim the paper and controls. */
+html[data-ui-chrome="classic"][data-theme="dark"] .shell-main {
+  background: url('/ornaments/paper-grain.svg'), radial-gradient(ellipse at top, var(--ice-paper-top), var(--ice-paper-bottom));
+}
+html[data-ui-chrome="classic"][data-theme="dark"] :is(.library-heading,.settings-header h1,.studio-header h1,.play-header h1) { color: var(--color-text-primary); }
+html[data-ui-chrome="classic"][data-theme="dark"] :is(.settings-block h2,.studio-panel h2,.play-view h2,.library-add-tile) { color: var(--ice-gold); }
+html[data-ui-chrome="classic"][data-theme="dark"] :is(.library-sort,.settings-nav,.studio-steps,.library-item-wrap,.studio-panel,.play-setup,.settings-block) {
+  background: var(--color-surface); border-color: var(--color-border); box-shadow: none;
+}
+html[data-ui-chrome="classic"][data-theme="dark"] .libris-btn.secondary { background: var(--color-surface-elevated); color: var(--color-text-primary); border-color: var(--color-border-strong); }
+html[data-ui-chrome="classic"][data-theme="dark"] .libris-btn.secondary:hover { background: var(--color-surface-hover); }
+html[data-ui-chrome="classic"][data-theme="dark"] .ice-reader { --ice-ink: #eee3c9; color: var(--ice-ink); }
+html[data-ui-chrome="classic"][data-theme="dark"] .ice-book {
+  background: url('/ornaments/paper-grain.svg'), linear-gradient(90deg,#111c16,#293027 3%,#293027 46%,#1c221b 49%,#090f0b 50%,#20271e 51%,#293027 55%,#293027 97%,#111c16);
+  box-shadow: inset 4px 0 #55523c, inset -4px 0 #55523c, inset 7px 0 #343e2e, inset -7px 0 #343e2e;
+  border-color: #7a724f;
+}
+html[data-ui-chrome="classic"][data-theme="dark"] .ice-book:is([data-columns="1"],[data-flow="scroll"]) {
+  background: url('/ornaments/paper-grain.svg'), radial-gradient(ellipse at top,#293027,#1c251e);
+}
+html[data-ui-chrome="classic"][data-theme="dark"] :is(.ice-columns,.ice-chapter-heading p) { color: #eee3c9; }
+html[data-ui-chrome="classic"][data-theme="dark"] .ice-chapter-heading h1 { color: #e0b584; }
+html[data-ui-chrome="classic"][data-theme="dark"] .ice-columns > p::first-letter { color: #c9d3ac; }
+html[data-ui-chrome="classic"][data-theme="dark"] :is(.ice-panel,.ice-dialog,.ice-loading,.ice-selection) {
+  background: var(--color-surface); color: var(--color-text-primary); border-color: var(--color-border-strong); box-shadow: 0 8px 26px #0006;
+}
+html[data-ui-chrome="classic"][data-theme="dark"] :is(.ice-panel h2,.ice-width-head,.ice-width-head span,.ice-width-slider,.ice-flow-label,.ice-flow small) { color: var(--color-text-secondary); }
+html[data-ui-chrome="classic"][data-theme="dark"] :is(.ice-panel button,.ice-selection button,.ice-flow-toggle,.ice-dialog textarea) { background: var(--color-surface-elevated); color: var(--color-text-primary); border-color: var(--color-border); box-shadow: none; }
+html[data-ui-chrome="classic"][data-theme="dark"] :is(.ice-panel button:hover,.ice-selection button:hover,.ice-panel button[aria-current],.ice-panel .ice-flow-toggle button.active) { background: var(--color-surface-active); color: var(--color-text-primary); }
+html[data-ui-chrome="classic"][data-theme="dark"] .ice-book[data-flow="scroll"] .ice-viewport { scrollbar-color: #899474 #1c251e; }
+.ice-page-counter { font-variant-numeric: tabular-nums; text-align: center; }
+@media(max-width:900px) {
+  html[data-ui-chrome="classic"] .shell { grid-template-rows: 36px minmax(0,1fr); }
+  html[data-ui-chrome="classic"] .shell-literary-note { display: none; }
+}
+@media(max-width:600px) {
+  html[data-ui-chrome="classic"] .shell-title { display: none; }
+  html[data-ui-chrome="classic"] .shell-nav-item { font-size: 13px; }
+  html[data-ui-chrome="classic"] .shell-nav-icon { width: 16px; height: 16px; }
+  html[data-ui-chrome="classic"] :is(.library,.studio,.settings,.play-view)::before { opacity: .08; }
+  html[data-ui-chrome="classic"] .ice-book { margin-inline: 4px; padding-block: 25px; }
+}

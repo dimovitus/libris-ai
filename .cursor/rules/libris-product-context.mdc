@@ -1,0 +1,32 @@
+---
+description: Libris AI — PROJECT_CONTEXT + ROADMAP + DESIGN_SYSTEM mandatory
+alwaysApply: true
+---
+
+# Libris AI — mandatory contracts
+
+Commercial product. North star: **READ → UNDERSTAND → CREATE → REMIX → DRAW**
+
+| Doc | Role |
+|-----|------|
+| `ROADMAP.md` | **Only** phase/wave source of truth (0–6 + Waves) |
+| `PROJECT_CONTEXT.md` | Product / money / engineering |
+| `DESIGN_SYSTEM.md` | Mandatory UI contract |
+| `AI_BOOK_STUDIO.md` | Studio detail (Phase 4) |
+| `VISUAL_BOOK_ENGINE.md` | Visual detail (Phase 5) |
+
+```text
+0 Craft → 1 Durable Reader → 2 Pro AI → 3 Knowledge Moat
+→ 4 Studio → 5 Visual → 6 Platform
+NOW: Libris Play (P2b ✅; P2c 🔧; next drafts → native smoke → real-provider). 6H packaging ✅ — listing/IAP or 4F queued. Premium UX removed; illustrations UI gated off. Advanced Reading Modes = FUTURE docs only.
+```
+
+Hard rules:
+
+- Book first; one Book Model (CONTENT+CANON+MEMORY+VISUAL BIBLE+VERSIONS).
+- Do not start Studio/Visual before Wave 2.5 sticky + Wave 3b Characters.
+- Phase 2 Pro AI does **not** wait for EPUB WYSIWYG or embeddings.
+- Phase 3 moat ships as **3a Search → 3b Characters → 3c Canon** (never one fat wave).
+- Phase 3 moat **does** unlock quality Studio/Visual.
+- UI not done until DESIGN_SYSTEM visual QA.
+- Prefer maintainable TS; justify by value / retention / WTP.

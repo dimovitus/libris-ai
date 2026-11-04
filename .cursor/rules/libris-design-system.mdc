@@ -1,0 +1,20 @@
+---
+description: Mandatory Libris UI/UX design contract — apply on all UI work
+globs: apps/desktop/**/*.{tsx,ts,css,html}
+alwaysApply: false
+---
+
+# DESIGN_SYSTEM contract (UI files)
+
+Before editing UI in this path, follow `DESIGN_SYSTEM.md` as a **binding contract**.
+
+Non-negotiables:
+
+1. Book is the hero — reading chrome stays minimal.
+2. No generic SaaS / dashboard / ChatGPT-clone layout.
+3. Tokens only for color, space, radius, type, shadow.
+4. Interaction states: idle, hover, active, loading, success, error, disabled.
+5. AI loading copy is contextual (“Understanding passage…”), not bare “Loading…”.
+6. Task incomplete until visual QA: hierarchy, spacing, typography, dark/light, hover/error.
+7. Reuse `@libris/ui` components; do not invent one-off duplicates.
+8. Current polish focus: Shell, Library, Reader, Selection bar, AI Panel, Settings, Book Details — not Studio yet.

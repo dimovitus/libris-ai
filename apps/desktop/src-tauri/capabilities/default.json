@@ -1,0 +1,48 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the main window and Libris docked web tools",
+  "windows": ["main"],
+  "webviews": ["main", "libris-web-dock-search", "libris-web-dock-translate"],
+  "permissions": [
+    "core:default",
+    "core:webview:allow-create-webview",
+    "core:webview:allow-webview-close",
+    "core:webview:allow-webview-show",
+    "core:webview:allow-set-webview-position",
+    "core:webview:allow-set-webview-size",
+    "core:webview:allow-create-webview-window",
+    "core:window:allow-create",
+    "core:window:allow-close",
+    "core:window:allow-set-focus",
+    "core:window:allow-set-title",
+    "core:window:allow-show",
+    "core:window:allow-set-position",
+    "core:window:allow-set-size",
+    "core:window:allow-set-fullscreen",
+    "opener:default",
+    "sql:default",
+    "sql:allow-load",
+    "sql:allow-execute",
+    "sql:allow-select",
+    "sql:allow-close",
+    {
+      "identifier": "http:default",
+      "allow": [
+        { "url": "https://openlibrary.org/**" },
+        { "url": "https://covers.openlibrary.org/**" },
+        { "url": "http://localhost:*/**" },
+        { "url": "http://127.0.0.1:*/**" },
+        { "url": "https://api.openai.com/**" },
+        { "url": "https://generativelanguage.googleapis.com/**" },
+        { "url": "https://api.anthropic.com/**" },
+        { "url": "https://openrouter.ai/**" },
+        { "url": "https://api.groq.com/**" },
+        { "url": "https://api.together.xyz/**" },
+        { "url": "https://translate.googleapis.com/**" },
+        { "url": "https://clients5.google.com/**" },
+        { "url": "https://translate.google.com/**" }
+      ]
+    }
+  ]
+}

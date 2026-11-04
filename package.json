@@ -1,0 +1,18 @@
+{
+  "name": "libris",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "dev": "pnpm --filter @libris/desktop tauri dev",
+    "dev:web": "pnpm --filter @libris/desktop dev",
+    "build": "pnpm -r --filter=./packages/* build && pnpm --filter @libris/desktop build",
+    "tauri": "pnpm --filter @libris/desktop tauri",
+    "bundle:msstore": "pnpm --filter @libris/desktop bundle:msstore",
+    "bundle:windows": "pnpm --filter @libris/desktop tauri build --config src-tauri/tauri.windows.conf.json"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.3"
+  }
+}

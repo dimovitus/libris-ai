@@ -1,0 +1,253 @@
+@import "./tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  height: 100%;
+}
+
+html {
+  color-scheme: light dark;
+}
+
+body {
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--color-text-primary);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* —— Button —— */
+.libris-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  padding: 0.55rem 1rem;
+  background: var(--color-accent);
+  color: var(--color-accent-fg);
+  font-weight: 550;
+  letter-spacing: 0.01em;
+  transition:
+    background var(--duration-fast) var(--ease),
+    border-color var(--duration-fast) var(--ease),
+    color var(--duration-fast) var(--ease),
+    box-shadow var(--duration-fast) var(--ease),
+    transform var(--duration-fast) var(--ease),
+    opacity var(--duration-fast) var(--ease);
+}
+
+.libris-btn:hover:not(:disabled) {
+  background: var(--color-accent-hover);
+}
+
+.libris-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.libris-btn.secondary:active:not(:disabled),
+.libris-btn.ghost:active:not(:disabled) {
+  background: var(--color-surface-active);
+}
+
+.libris-btn.secondary {
+  background: transparent;
+  color: var(--color-text-primary);
+  border-color: var(--color-border-strong);
+}
+
+.libris-btn.secondary:hover:not(:disabled) {
+  background: var(--color-surface-hover);
+}
+
+.libris-btn.ghost {
+  background: transparent;
+  color: var(--color-text-secondary);
+  border-color: transparent;
+  padding-inline: 0.65rem;
+  font-weight: 500;
+}
+
+.libris-btn.ghost:hover:not(:disabled) {
+  background: var(--color-surface-hover);
+  color: var(--color-text-primary);
+}
+
+.libris-btn.ai {
+  background: var(--color-ai-soft);
+  color: var(--color-ai);
+  border-color: transparent;
+}
+
+.libris-btn.ai:hover:not(:disabled) {
+  background: var(--color-accent-soft);
+}
+
+.libris-btn.ai.active {
+  background: var(--color-accent);
+  color: var(--color-accent-fg);
+}
+
+.libris-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.libris-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-text-secondary);
+  transition:
+    background var(--duration-fast) var(--ease),
+    color var(--duration-fast) var(--ease),
+    transform var(--duration-fast) var(--ease);
+}
+
+.libris-icon-btn:hover:not(:disabled) {
+  background: var(--color-surface-hover);
+  color: var(--color-text-primary);
+}
+
+.libris-icon-btn:active:not(:disabled) {
+  background: var(--color-surface-active);
+  transform: translateY(1px);
+}
+
+.libris-icon-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* —— Progress —— */
+.libris-progress {
+  height: 3px;
+  width: 100%;
+  border-radius: 999px;
+  background: var(--color-border);
+  overflow: hidden;
+}
+
+.libris-progress > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-accent);
+  transition: width var(--duration-slow) var(--ease);
+}
+
+/* —— Book cover —— */
+.libris-book-cover {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background:
+    linear-gradient(165deg, #243d38 0%, #1a6b5c 48%, #a8956a 100%);
+  color: #f7f4ee;
+  box-shadow: var(--shadow-md);
+  transition:
+    transform var(--duration) var(--ease),
+    box-shadow var(--duration) var(--ease);
+}
+
+.libris-book-cover img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.libris-book-cover .fallback-title {
+  position: absolute;
+  inset: auto var(--space-4) var(--space-4) var(--space-4);
+  font-family: var(--font-reading);
+  font-size: 1.05rem;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* —— Panel —— */
+.libris-panel {
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+/* —— Toast (status confirmations) —— */
+.libris-toast {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  animation: libris-toast-in var(--duration-fast) var(--ease) both;
+}
+
+@keyframes libris-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .libris-toast {
+    animation: none;
+  }
+
+  .libris-btn:active:not(:disabled),
+  .libris-icon-btn:active:not(:disabled) {
+    transform: none;
+  }
+}
